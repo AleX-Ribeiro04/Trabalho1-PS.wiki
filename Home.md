@@ -1,9 +1,13 @@
 Trabalho1-PS wiki!
 
-Alunos
+Alunos:
+
 Alexandre Ribeiro de Souza - 10417845
+
 Luis Felipe Cunha - 10419514
+
 Edson Fu - 10419137
+
 
 Nosso tema é um sistema de gestão de atividades acadêmicas
 
