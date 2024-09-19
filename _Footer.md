@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2Foperacionalti%2Fuml-diagrama-de-casos-de-uso-29f4358ce4d5&psig=AOvVaw3z3WuHWKoC-V6Y0x7SOX5H&ust=1726794394525000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOjv8dHpzYgDFQAAAAAdAAAAABAK)
