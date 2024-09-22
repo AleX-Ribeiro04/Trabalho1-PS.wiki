@@ -39,10 +39,16 @@ Reagendamento de consulta
 
 Fluxo Principal:
 Ações do Ator	                                             Ações do Sistema
+
+
 O cliente faz login no sistema.                   | 1. O sistema autentica o cliente.
+
 O cliente navega até a seção de consultores.      | 2. O sistema exibe a lista de consultores disponíveis.
+
 O cliente seleciona um consultor.                 | 3. O sistema exibe a agenda do consultor.
+
 O cliente escolhe uma data e horário disponíveis. | 4. O sistema reserva o horário e registra o agendamento.
+
 O cliente confirma o agendamento.                 | 5. O sistema envia uma notificação de confirmação para o cliente e consultor.
 
 
