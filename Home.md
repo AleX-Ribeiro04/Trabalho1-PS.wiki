@@ -15,18 +15,14 @@ Será um sistema que conecta consultores (em diversas áreas como psicologia, nu
 
 Casos de Uso
 
-Buscar Consultores por Especialidade
+Cliente - Buscar Consultores por Especialidade
 
-Agendar Consulta
+Cliente - Agendar Consulta
 
-Cancelar Consulta
+Cliente - Cancelar Consulta
 
-Realizar Consulta Online
+Cliente, Consultor - Realizar Consulta Online
 
-Enviar Mensagens ao Consultor
+Cliente - Enviar Mensagens ao Consultor
 
-Avaliar Consultor
-
-Consultor Cadastrar Disponibilidade de Horários
-
-Verificar Agenda de Consultas do Consultor
+Consultor - Cadastrar Disponibilidade de Horários
