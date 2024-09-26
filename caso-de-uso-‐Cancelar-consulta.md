@@ -697,18 +697,18 @@ div.WordSection1
 <body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-
+Cancelar consulta
 Identificador | UC002
 -- | --
-Nome |  
-Atores |  
-Sumário |  
-Complexidade |  
-Regras de Negócio |  
-Pré-condições |  
-Pós-condição |  
-Pontos de Inclusão |  
-Pontos de Extensão |  
+Nome |  Cancelar consulta
+Atores |   Cliente, Consultor, Sistema de Notificação
+Sumário |  Cliente cancela uma consulta marcada com consultor
+Complexidade |  Média
+Regras de Negócio |  O cliente só pode cancela a agendamento marcado.
+Pré-condições |  O cliente estiver agendado em um horário da consulta
+Pós-condição |  O horário da consulta marcada foi cancelada e taxa da consulta voltar
+Pontos de Inclusão | entrar em opção de cancelamento
+Pontos de Extensão | Não estiver marcado a consulta
 
 
 
