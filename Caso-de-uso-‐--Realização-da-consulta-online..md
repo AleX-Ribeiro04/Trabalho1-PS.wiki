@@ -1,1 +1,1 @@
-file:///C:/Users/Luis%20Felipe%20Cunha/Downloads/Template%20de%20Caso%20de%20USo%20Perfeito%20para%20N2.pdf
+[Template de Caso de USo Perfeito para N2.pdf](https://github.com/user-attachments/files/17962716/Template.de.Caso.de.USo.Perfeito.para.N2.pdf)
