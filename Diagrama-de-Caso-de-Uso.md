@@ -1,1 +1,1 @@
-![casosdeuso drawio](https://github.com/user-attachments/assets/64c08279-bc3d-47db-8d4e-91015fc10f9d)
+![Diagrama sem nome drawio](https://github.com/user-attachments/assets/fe0601d6-e918-41c1-b90f-f8c95a8a6c00)
