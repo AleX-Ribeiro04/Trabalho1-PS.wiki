@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/4d222182-c749-40ae-b9bd-7db1ee936ff3)
+![Diagrama em branco](https://github.com/user-attachments/assets/d6d88396-8b39-4dc8-a070-933376fb16cb)
