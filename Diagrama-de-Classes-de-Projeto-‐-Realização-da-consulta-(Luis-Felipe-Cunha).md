@@ -1,1 +1,2 @@
-![image](https://github.com/user-attachments/assets/77e43183-797c-45d5-a9e4-ee5bc420896d)
+Diagrama atualizado em 02/12/2024
+![image](https://github.com/user-attachments/assets/2ff4837d-7394-4f8f-8e4e-42835a147237)
